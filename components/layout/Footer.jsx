@@ -3,7 +3,7 @@ import { Shield } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#070c1f] border-t border-slate-800 text-slate-400 py-16">
+    <footer className="bg-slate-900 border-t border-slate-800 text-slate-400 py-16">
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-4 gap-10">
         
         {/* Brand */}
@@ -52,7 +52,7 @@ export default function Footer() {
 
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 md:px-12 mt-12 pt-8 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 mt-12 pt-8 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500">
         <p>&copy; {new Date().getFullYear()} Apex Legal Counsel. All rights reserved.</p>
         <p className="mt-2 sm:mt-0">Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
       </div>

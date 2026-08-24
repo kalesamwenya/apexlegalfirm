@@ -26,18 +26,18 @@ const articles = [
 
 export default function Insights() {
   return (
-    <section id="insights" className="py-28 bg-[#0A1128] relative border-t border-slate-800">
+    <section id="insights" className="py-28 bg-white relative border-t border-slate-200">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16">
           <div>
             <span className="text-xs uppercase tracking-widest text-[#C5A059] font-semibold">
               Thought Leadership
             </span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold text-white mt-3">
+            <h2 className="font-serif text-3xl md:text-5xl font-bold text-slate-950 mt-3">
               Legal Insights & Updates
             </h2>
           </div>
-          <p className="text-slate-400 max-w-md mt-4 md:mt-0 font-light text-sm md:text-base">
+          <p className="text-slate-600 max-w-md mt-4 md:mt-0 font-light text-sm md:text-base">
             Expert commentaries on emerging regulatory shifts, corporate governance, and complex case studies.
           </p>
         </div>
@@ -50,10 +50,10 @@ export default function Insights() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-[#0D1632] border border-slate-800 p-8 rounded-xl flex flex-col justify-between hover:border-[#C5A059]/40 transition-colors shadow-xl"
+              className="bg-slate-50 border border-slate-200 p-8 rounded-xl flex flex-col justify-between hover:border-[#C5A059]/40 transition-colors shadow-sm"
             >
               <div>
-                <div className="flex items-center justify-between text-xs text-slate-400 mb-4">
+                <div className="flex items-center justify-between text-xs text-slate-500 mb-4">
                   <span className="text-[#C5A059] uppercase tracking-widest font-semibold">
                     {item.category}
                   </span>
@@ -62,14 +62,14 @@ export default function Insights() {
                     {item.date}
                   </span>
                 </div>
-                <h3 className="font-serif text-xl font-bold text-white mb-3 leading-snug">
+                <h3 className="font-serif text-xl font-bold text-slate-950 mb-3 leading-snug">
                   {item.title}
                 </h3>
-                <p className="text-slate-400 text-sm font-light leading-relaxed">
+                <p className="text-slate-600 text-sm font-light leading-relaxed">
                   {item.excerpt}
                 </p>
               </div>
-              <div className="mt-8 pt-4 border-t border-slate-800 flex items-center gap-2 text-xs uppercase tracking-wider text-[#C5A059] font-medium cursor-pointer group">
+              <div className="mt-8 pt-4 border-t border-slate-200 flex items-center gap-2 text-xs uppercase tracking-wider text-[#C5A059] font-medium cursor-pointer group">
                 <span>Read Article</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </div>
