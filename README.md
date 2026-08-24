@@ -35,5 +35,5 @@ Make sure you have [Node.js](https://nodejs.org/) installed on your system.
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/kalesamwenya/apexlegalfirm.git](https://github.com/kalesamwenya/apexlegalfirm.git)
-   cd apexlegalfirm
+   git clone [https://github.com/kalesamwenya/apex-legal-counsel.git](https://github.com/kalesamwenya/apex-legal-counsel.git)
+   cd apex-legal-counsel
